@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paintball Bomb Timer</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#121212" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Bomb Timer</h1>
+    <div id="timer" class="timer">02:00</div>
+    <div class="buttons">
+      <button id="plant" class="btn btn-plant" aria-label="Plantează bomba">Plant</button>
+      <button id="defuse" class="btn btn-defuse" aria-label="Defuzează bomba" disabled>Defuse</button>
+    </div>
+    <div class="status" id="status">Pregătit</div>
+    <div class="actions">
+      <button id="install" class="btn-secondary" hidden>Instalează aplicația</button>
+      <button id="reset" class="btn-secondary" hidden>Reset</button>
+      <label class="volume">
+        Volum: <input id="volume" type="range" min="0" max="1" step="0.01" value="1">
+      </label>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
